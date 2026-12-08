@@ -43,28 +43,23 @@ jobs:
           chmod 600 ~/.ssh/deploy_key
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
 
-      - name: Upload files
+      - name: Upload files, build and restart
         env:
           HOST: ${{ secrets.VPS_HOST }}
           USER: ${{ secrets.VPS_USER }}
           PORT: ${{ secrets.VPS_PORT || '22' }}
           DEPLOY_PATH: ${{ secrets.VPS_PATH }}
         run: |
-          rsync -az --delete \
-            --exclude '.git/' --exclude '.github/' --exclude 'node_modules/' \
-            --exclude 'data/' --exclude '.env' \
-            -e "ssh -i ~/.ssh/deploy_key -p $PORT" \
-            ./ "$USER@$HOST:$DEPLOY_PATH/"
-
-      - name: Build and restart
-        env:
-          HOST: ${{ secrets.VPS_HOST }}
-          USER: ${{ secrets.VPS_USER }}
-          PORT: ${{ secrets.VPS_PORT || '22' }}
-          DEPLOY_PATH: ${{ secrets.VPS_PATH }}
-        run: |
-          ssh -i ~/.ssh/deploy_key -p "$PORT" "$USER@$HOST" \
-            "cd '$DEPLOY_PATH' && docker compose up -d --build --remove-orphans && docker image prune -f"
+          test -n "$DEPLOY_PATH" && test "$DEPLOY_PATH" != "/"
+          # Plain ssh + tar, no rsync needed on the server. Files are only added or
+          # overwritten, never deleted; the deploy stops if the folder has no .env.
+          tar czf - --exclude=.git --exclude=.github --exclude=node_modules --exclude=data --exclude=.env . \
+            | ssh -i ~/.ssh/deploy_key -p "$PORT" "$USER@$HOST" "set -eu
+                cd '$DEPLOY_PATH'
+                test -f .env || { echo 'No .env in deploy folder, aborting'; exit 1; }
+                tar xzf -
+                docker compose up -d --build --remove-orphans
+                docker image prune -f"
 
       - name: Health check
         env:
