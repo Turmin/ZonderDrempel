@@ -4,7 +4,8 @@
   "description": "Accessibility scan and service website for webshops",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "batch-scan": "node scripts/batch-scan.js"
   },
   "license": "MIT",
   "dependencies": {
