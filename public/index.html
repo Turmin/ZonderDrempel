@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zonder Drempel – Je webshop toegankelijk volgens de European Accessibility Act</title>
+<meta name="description" content="Gratis toegankelijkheidsscan voor je webshop. Wij lossen de problemen op in je thema en controleren elke maand of je webshop toegankelijk blijft.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="Zonder Drempel, naar de homepage">
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0b5d5b"/><path d="M7 22h6v-5h6v-5h6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Zonder Drempel
+    </a>
+    <nav aria-label="Hoofdmenu">
+      <ul>
+        <li><a href="#waarom">Waarom nu</a></li>
+        <li><a href="#aanpak">Aanpak</a></li>
+        <li><a href="#pakketten">Pakketten</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">European Accessibility Act</p>
+        <h1 id="hero-title">Is jouw webshop toegankelijk? De wet vraagt het al.</h1>
+        <p class="lead">Sinds 28 juni 2025 moeten webshops bruikbaar zijn voor mensen met een beperking, en de ACM controleert daarop. Scan je webshop gratis en zie binnen een minuut waar het misgaat.</p>
+        <ul class="checks">
+          <li>Gratis scan van één pagina, met rapport als PDF</li>
+          <li>Uitleg in gewoon Nederlands</li>
+          <li>Wij lossen de problemen op in je thema</li>
+        </ul>
+      </div>
+
+      <div class="scan-card" id="scan">
+        <h2>Gratis toegankelijkheidsscan</h2>
+        <form id="scan-form" novalidate>
+          <label for="scan-url">Adres van je webshop</label>
+          <div class="scan-row">
+            <input id="scan-url" name="url" type="text" inputmode="url" autocomplete="url" placeholder="jouwwebshop.nl" required aria-describedby="scan-help">
+            <button class="btn" type="submit">Scan mijn webshop</button>
+          </div>
+          <p id="scan-help" class="help">Tip: scan ook een productpagina. Daar zitten vaak de meeste problemen.</p>
+        </form>
+        <div id="scan-status" class="status" role="status" aria-live="polite"></div>
+        <div id="scan-result" class="scan-result" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="waarom" class="section" aria-labelledby="waarom-title">
+    <div class="wrap">
+      <h2 id="waarom-title">Waarom nu?</h2>
+      <p class="section-lead">Toegankelijkheid is geen wens meer, maar een wettelijke plicht. En de meeste webshops voldoen nog niet.</p>
+      <div class="cards">
+        <article class="card">
+          <p class="big">28 juni 2025</p>
+          <h3>De wet geldt al</h3>
+          <p>Sinds deze datum geldt de European Accessibility Act. De ACM houdt toezicht op webshops en kan na een waarschuwing boetes opleggen.</p>
+        </article>
+        <article class="card">
+          <p class="big">61%</p>
+          <h3>Van de grootste webshops voldoet niet</h3>
+          <p>Uit onderzoek van de ACM naar de grootste Nederlandse webwinkels bleek dat 61% niet digitaal toegankelijk is.</p>
+        </article>
+        <article class="card">
+          <p class="big">10+ / €2 mln</p>
+          <h3>Voor wie het geldt</h3>
+          <p>De regels gelden voor bedrijven met 10 of meer medewerkers en/of een jaaromzet van meer dan 2 miljoen euro.</p>
+        </article>
+        <article class="card">
+          <p class="big">WCAG 2.2</p>
+          <h3>De lat gaat omhoog</h3>
+          <p>Webshops moeten voldoen aan WCAG-niveau AA. In de loop van 2026 wordt WCAG 2.2 de standaard, met extra eisen.</p>
+        </article>
+      </div>
+      <p class="source">Bronnen: <a href="https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten">ACM, toegankelijkheid van e-handelsdiensten</a> en <a href="https://www.acm.nl/nl/publicaties/acm-klant-met-beperking-kan-bij-merendeel-grote-webwinkels-niet-terecht">ACM-onderzoek naar webwinkels</a>.</p>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="widget-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="widget-title">Een widget is geen oplossing</h2>
+        <p>Er zijn veel apps die met één klik "volledig compliant" beloven. Ze zetten een knopje op je site om de tekst groter te maken of het contrast aan te passen. Maar de fouten in je thema blijven gewoon zitten: knoppen zonder naam, velden zonder label, een checkout die niet met het toetsenbord werkt.</p>
+        <p><strong>Wij repareren de code zelf.</strong> Zo is je webshop echt bruikbaar, voor iedereen, ook zonder extra knopjes.</p>
+      </div>
+      <table class="compare">
+        <caption>Widget vergeleken met Zonder Drempel</caption>
+        <thead>
+          <tr><td></td><th scope="col">Widget</th><th scope="col">Zonder Drempel</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Fouten in je thema opgelost</th><td>Nee</td><td>Ja</td></tr>
+          <tr><th scope="row">Werkt met schermlezers</th><td>Beperkt</td><td>Ja</td></tr>
+          <tr><th scope="row">Uitleg in het Nederlands</th><td>Meestal niet</td><td>Ja</td></tr>
+          <tr><th scope="row">Maandelijkse controle</th><td>Automatisch</td><td>Automatisch en handmatig</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="aanpak" class="section" aria-labelledby="aanpak-title">
+    <div class="wrap">
+      <h2 id="aanpak-title">Zo pakken we het aan</h2>
+      <ol class="steps">
+        <li>
+          <h3>Scannen en testen</h3>
+          <p>We scannen je belangrijkste pagina's en testen met de hand wat een scan niet ziet: toetsenbordbediening, de checkout en schermlezers.</p>
+        </li>
+        <li>
+          <h3>Repareren</h3>
+          <p>We lossen de problemen op in je thema: labels, knoppen, contrast, koppen en focus. Je krijgt vooraf een vaste prijs.</p>
+        </li>
+        <li>
+          <h3>Toegankelijkheidsinformatie</h3>
+          <p>We stellen de informatie op die je volgens de wet moet geven over hoe toegankelijk je webshop is.</p>
+        </li>
+        <li>
+          <h3>Elke maand controleren</h3>
+          <p>Nieuwe producten, apps en thema-updates brengen nieuwe fouten mee. We controleren elke maand en lossen ze op.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="eerlijk-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="eerlijk-title">Eerlijk over wat we beloven</h2>
+        <p>Een keurmerk of certificaat is niet verplicht, en wij verkopen dat ook niet. We beloven geen "100% compliant" met één klik. Wel vinden we de problemen, lossen we ze op en houden we je webshop daarna in de gaten.</p>
+      </div>
+      <div>
+        <h2>Ook goed voor je omzet</h2>
+        <p>Duidelijke labels, heldere foutmeldingen en een checkout die met het toetsenbord werkt, helpen iedere bezoeker. Minder mensen haken af, en je bereikt klanten die je nu misloopt.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pakketten" class="section" aria-labelledby="pakketten-title">
+    <div class="wrap">
+      <h2 id="pakketten-title">Pakketten</h2>
+      <p class="section-lead">Vaste prijzen, vooraf bekend. Geen uurtje-factuurtje.</p>
+      <div class="cards three">
+        <article class="card price">
+          <h3>Scan</h3>
+          <p class="amount">Gratis</p>
+          <ul>
+            <li>Automatische scan van één pagina</li>
+            <li>Rapport als PDF</li>
+            <li>Uitleg per probleem</li>
+          </ul>
+          <a class="btn alt" href="#scan">Start de scan</a>
+        </article>
+        <article class="card price featured">
+          <h3>Toegankelijk maken</h3>
+          <p class="amount">Vaste prijs</p>
+          <ul>
+            <li>Scan en handmatige test van je belangrijkste pagina's</li>
+            <li>Reparaties in je thema</li>
+            <li>Toegankelijkheidsinformatie voor je webshop</li>
+          </ul>
+          <a class="btn" href="#contact">Vraag een prijs aan</a>
+        </article>
+        <article class="card price">
+          <h3>Toegankelijk blijven</h3>
+          <p class="amount">Per maand</p>
+          <ul>
+            <li>Maandelijkse controle</li>
+            <li>Nieuwe fouten opgelost</li>
+            <li>Kort maandrapport</li>
+          </ul>
+          <a class="btn alt" href="#contact">Meer informatie</a>
+        </article>
+      </div>
+      <p class="help">Voor Shopify, WooCommerce en andere platforms.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt" aria-labelledby="contact-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="contact-title">Laat ons je webshop toegankelijk maken</h2>
+        <p>Vertel kort iets over je webshop. We kijken ernaar en sturen je binnen twee werkdagen een voorstel met een vaste prijs.</p>
+        <p id="contact-scan-note" class="note" hidden>Je scanrapport wordt meegestuurd met je aanvraag.</p>
+      </div>
+      <div>
+        <form id="contact-form" class="form" novalidate>
+          <div class="hp" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" id="scan_id" name="scan_id">
+          <div class="field">
+            <label for="name">Naam <span class="req">(verplicht)</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mailadres <span class="req">(verplicht)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="company">Bedrijfsnaam</label>
+            <input id="company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="shop_url">Adres van je webshop</label>
+            <input id="shop_url" name="shop_url" type="text" inputmode="url" autocomplete="url">
+          </div>
+          <div class="field">
+            <label for="platform">Platform</label>
+            <select id="platform" name="platform">
+              <option>Weet ik niet</option>
+              <option>Shopify</option>
+              <option>WooCommerce</option>
+              <option>Lightspeed</option>
+              <option>Magento</option>
+              <option>Mijnwebwinkel</option>
+              <option>Anders</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Bericht</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <button class="btn" type="submit">Verstuur aanvraag</button>
+          <p class="help">We gebruiken je gegevens alleen om op je aanvraag te reageren.</p>
+          <div id="contact-status" class="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Veelgestelde vragen</h2>
+      <details>
+        <summary>Geldt de wet ook voor mijn webshop?</summary>
+        <p>De regels gelden als je aan consumenten verkoopt en 10 of meer mensen in dienst hebt en/of meer dan 2 miljoen euro omzet per jaar draait. Twijfel je? Neem contact op, dan kijken we mee.</p>
+      </details>
+      <details>
+        <summary>Vindt de gratis scan alle problemen?</summary>
+        <p>Nee. Een automatische scan vindt een deel van de problemen. Toetsenbordbediening, de volgorde voor schermlezers en de checkout moeten met de hand worden getest. Dat doen wij in het pakket "Toegankelijk maken".</p>
+      </details>
+      <details>
+        <summary>Krijg ik een keurmerk of certificaat?</summary>
+        <p>Nee. Een keurmerk is volgens de ACM niet verplicht. Wij zorgen dat je webshop echt toegankelijk wordt en blijft, en leggen vast wat we hebben getest en opgelost.</p>
+      </details>
+      <details>
+        <summary>Moet ik een nieuw thema of een nieuwe webshop?</summary>
+        <p>Bijna nooit. De meeste problemen lossen we op in je bestaande thema.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Zonder Drempel</p>
+    <p>De scan gebruikt de open-source software axe-core. Het rapport is een automatische momentopname en geen volledige audit.</p>
+  </div>
+</footer>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
